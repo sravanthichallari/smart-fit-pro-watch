@@ -1,0 +1,818 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    
+    scroll-padding-top:80px ;
+    scroll-behavior: smooth;
+}
+body{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg,#eee,#ddd);
+}
+.navigation{
+    width: 100%;
+    height: 50px;
+    background: blue;
+    box-shadow: 0px 0px 10px black;
+    text-shadow: 10px 0px 10px black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    /* padding: 20px; */
+    /* gap:10px; */
+    padding-left: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+}
+
+.navigation .links {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap:20px;
+    text-shadow: 10px 0px 10px black;
+    padding-right: 20px;
+    
+}
+
+.navigation .links a{
+    color: white;
+    text-decoration:none;
+    position: relative;
+}
+.navigation .links a:hover{
+    color:black;
+}
+.header{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: black; */
+    margin-top: 30px;
+
+}
+.header .class1{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    margin-top: 180px;
+    gap: 20px;
+}
+.header .class1 h2{
+    font-size: 70px;
+
+}
+.header .class1 p{
+    font-size: larger;
+}
+.header .class1 button{
+    background: blue;
+    border: 10px solid blue;
+    color: white;
+    border-radius: 5px;
+    transition: all ease-in 3ms;
+    cursor: pointer;
+}
+.header .class1 button:active{
+    scale:0.9;
+}
+.header .class1 button:hover{
+    background: black;
+    border: 10px solid black;
+    
+
+}
+.header .class2{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    
+}
+
+.header .class2 img{
+    width: 100%;
+    height: 350px;
+    margin-top: 40px;
+    border-radius:40px;
+}
+.feature {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+.feature h3{
+    font-size: 30px;
+}
+.cardcontainer{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: aqua; */
+    gap: 10px;
+    /* padding: 20px; */
+    background: white;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.cardcontainer .card{
+    width: 20%;
+    /* border: 10px solid black; */
+    height:180px ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg,#eee,#ddd);
+    border-radius: 10px;
+    transition: all ease-in 3ms;
+}
+.cardcontainer .card:active{
+    scale: 0.9;
+}
+.ask{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    background: white;
+
+}
+.ask .mat{
+    width: 70%;
+    height: 200px;
+    gap: 20px;
+    padding-left: 20px;
+}
+.ask .mat h2{
+    padding-bottom: 30px;
+}
+.ask .pick{
+    width: 40%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+
+}
+.ask .pick img{
+    width: 40%;
+    height: 200px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.productgallery{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    
+}
+.productgallery h1{
+    padding-top: 30px;
+}
+.imgcontainer{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding-top:0px;
+    gap: 10px;
+    padding: 5px;
+    background: white;
+}
+
+.imgcontainer .img1{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    /* transform:translate(50px) */
+    /* animation:shrink forwards alternate-reverse 1s; */
+    transition: all ease-in 1s;
+    
+}
+    
+
+/* .imgcontainer .img1:active{
+        transform:translatey(50px)
+} */
+.imgcontainer .img1:active{
+    scale: 4;   
+}
+    
+    
+
+
+/* @keyframes shrink {
+    0% {
+        transform: scaley(0.9);
+    }
+    100% {
+        transform: scaley(0.5);
+    }
+}
+     */
+.imgcontainer .img2{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+    background: white;
+}
+.imgcontainer .img2:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer .img3{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer .img3:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer .img4{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer .img4:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer1{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+    gap: 10px;
+    padding: 5px;
+    margin-bottom: 30px;
+    background: white;
+}
+
+.imgcontainer1 .img1{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer1 .img1:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer1 .img2{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer1 .img2:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer1 .img3{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer1 .img3:active{
+    scale: 4;   
+}
+    
+    
+.imgcontainer1 .img4{
+    width: 25%;
+    height: 300px;
+    border-radius: 20px;
+    border: 3px solid gray;
+    transition: all ease-in 1s;
+}
+.imgcontainer1 .img4:active{
+    scale: 4;   
+}
+.details{
+    width: 100%;
+    height: 250px;
+    /* background: white; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+    
+.details h3{
+    padding-bottom: 10px;
+}
+.details ul{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    list-style: none;
+    gap: 10px;
+
+}
+.customer{
+    width: 100%;
+    height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.revievcontainer{
+    width: 100%;
+    height: 100px;
+    display: flex ;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    
+    background: white;
+
+
+}
+.revievcontainer .reviev{
+    width: 20%;
+    height:80px ;
+    /* border: 3px solid pink; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(120deg,#eee,#ddd);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+    
+}
+.contact{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+.contact h3{
+    padding-bottom: 10px;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact form input{
+    width: 200px;
+    height: 30px;
+}
+.contact form button{
+    height: 30px;
+    background: blue;
+    border: blue;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    box-shadow: 0px 0px 10px  blue;
+    font-weight: 600;
+}
+.contact form button:active{
+    scale:0.9;
+}
+.footer1{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer1 .content1{
+    width: 55%;
+    height: 200px;
+    gap:20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+
+}
+.footer1 .content2{
+    width: 20%;
+    height: 200px;
+    gap:5px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+}
+.footer1 .content2 a{
+    text-decoration: none;
+}
+.footer1 .content3{
+    width: 20%;
+    height: 200px;
+    gap:5px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+
+}
+.footer1 .content3 a{
+    text-decoration: none;
+}
+footer{
+    background: blue;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+@media screen and (min-width:400px){
+    .navigation .links i{
+        display:none;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .navigation h2{
+        width: 50%;
+        font-size: 20px;
+        
+
+    }
+
+
+    .navigation .links a{
+        color: white;
+        text-decoration:none;
+        position: relative;
+        display: none;
+    }
+    .header{
+        width: 100%;
+        height: 400px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /* background: black; */
+        margin-top: -35px;
+        
+
+    }
+    .header .class1{
+        width: 100%;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 20px;
+        
+    }
+    .header .class1 h2{
+        font-size: 30px;
+
+    }
+    .header .class1 p{
+        font-size: larger;
+    }
+    .header .class1 button{
+        background: blue;
+        border: 10px solid blue;
+        color: white;
+        border-radius: 5px;
+        transition: all ease-in 3ms;
+        cursor: pointer;
+    }
+    .header .class1 button:active{
+        scale:0.9;
+    }
+    .header .class1 button:hover{
+        background: black;
+        border: 10px solid black;
+    
+
+    }
+    .header .class2{
+        width: 100%;
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+    
+    }
+
+    .header .class2 img{
+        width: 100%;
+        height:70%;
+        margin-top: 40px;
+        border-radius:40%;
+    
+    }
+    .feature {
+        width: 100%;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        margin-top: 30px;
+    }
+    .feature h3{
+        font-size: 30px;
+    }
+    .cardcontainer{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-color: aqua; */
+        gap: 10px;
+        /* padding: 20px; */
+        background: white;
+        padding-left: 10px;
+        padding-right: 10px;
+        flex-wrap: wrap;
+    }
+    .cardcontainer .card{
+        width: 40%;
+        /* border: 10px solid black; */
+        height:180px ;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(180deg,#eee,#ddd);
+        border-radius: 10px;
+        transition: all ease-in 3ms;
+        padding: 8px;
+    }
+    .cardcontainer .card:active{
+        scale: 0.9;
+    }
+    .ask{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        padding-top: 10px;
+    }
+    .ask .mat{
+        width: 100%;
+        height: 100%;
+        gap: 20px;
+        padding-left: 20px;
+    }
+    .ask .mat h2{
+        padding-bottom: 30px;
+    }
+    .ask .pick{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+        .ask .pick img{
+        width: 60%;
+        height: 200px;
+        border-radius: 20px;
+        margin-top: 10px;
+    }
+    .imgcontainer{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 5px;
+        background: white;
+        flex-wrap: wrap;
+        padding-top: 20px;
+
+    }
+
+    .imgcontainer .img1{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        /* transform:translate(50px) */
+        /* animation:shrink forwards alternate-reverse 1s; */
+        transition: all ease-in 1s;
+    
+    
+    }
+    
+
+/* .imgcontainer .img1:active{
+        transform:translatey(50px)
+} */
+    .imgcontainer .img1:active{
+        scale: 4;   
+    }
+    
+    
+
+
+/* @keyframes shrink {
+    0% {
+        transform: scaley(0.9);
+    }
+    100% {
+        transform: scaley(0.5);
+    }
+}
+     */
+    .imgcontainer .img2{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+        background: white;
+    }
+    .imgcontainer .img2:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer .img3{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer .img3:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer .img4{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer .img4:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer1{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    
+        gap: 10px;
+        padding: 5px;
+        margin-bottom: 30px;
+        background: white;
+    }
+
+    .imgcontainer1 .img1{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer1 .img1:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer1 .img2{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer1 .img2:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer1 .img3{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer1 .img3:active{
+        scale: 4;   
+    }
+    
+    
+    .imgcontainer1 .img4{
+        width: 40%;
+        height: 300px;
+        border-radius: 20px;
+        border: 3px solid gray;
+        transition: all ease-in 1s;
+    }
+    .imgcontainer1 .img4:active{
+        scale: 4;   
+    }
+    .revievcontainer{
+        width: 100%;
+        height: 100%;
+        display: flex ;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 30px;
+    
+        background: white;
+        
+
+
+    }
+    .revievcontainer .reviev{
+        width: 90%;
+        height:80px ;
+        /* border: 3px solid pink; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(120deg,#eee,#ddd);
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px gray;
+    
+    }
+    .footer1 .content3{
+        width: 30%;
+        height: 250px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 5px;
+    }
+}
